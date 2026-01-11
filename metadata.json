@@ -1,0 +1,7 @@
+{
+  "name": "DocTrace",
+  "description": "Forensic document analysis tool that reconstructs the lifecycle, edit history, and behavioral patterns of Word documents using metadata extraction and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
